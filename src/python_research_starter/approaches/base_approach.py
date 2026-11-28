@@ -11,9 +11,9 @@ from python_research_starter.structs import Action, Goal, State, Task
 class Approach(abc.ABC):
     """A base class defining the API for an approach.
 
-    In this example, an approach has access to the transition function,
-    cost function, and goal function of a benchmark, but it does not
-    have access to the task distribution.
+    In this example, an approach has access to the transition function, cost function,
+    and goal function of a benchmark, but it does not have access to the task
+    distribution.
     """
 
     def __init__(

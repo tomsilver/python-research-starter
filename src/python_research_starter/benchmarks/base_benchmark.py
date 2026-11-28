@@ -10,9 +10,9 @@ from python_research_starter.structs import Action, Goal, State, Task
 class Benchmark(abc.ABC):
     """A base class defining the API for a benchmark.
 
-    In this example, a benchmark is a sequential decision-making problem
-    with a distribution over initial states and goals. There is a train-
-    test split in the distribution.
+    In this example, a benchmark is a sequential decision-making problem with a
+    distribution over initial states and goals. There is a train-test split in the
+    distribution.
     """
 
     @abc.abstractmethod
