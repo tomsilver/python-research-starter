@@ -9,8 +9,9 @@ def test_maze_benchmark():
     """Tests for MazeBenchmark()."""
     env = MazeBenchmark(5, 8, 5, 8)
     rng = np.random.default_rng(123)
-    tasks = env.generate_tasks(3, "train", rng)
-    assert len(tasks) == 3
+    num_tasks = 3
+    tasks = env.generate_tasks(num_tasks, "train", rng)
+    assert len(tasks) == num_tasks
     task = tasks[0]
     state = task.init
     goal = task.goal

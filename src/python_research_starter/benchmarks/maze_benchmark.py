@@ -36,6 +36,8 @@ class MazeBenchmark(Benchmark):
     _left: ClassVar[int] = 2
     _right: ClassVar[int] = 3
 
+    _walk_end_threshold: ClassVar[float] = 0.99
+
     def __init__(
         self,
         min_height: int,
@@ -82,7 +84,7 @@ class MazeBenchmark(Benchmark):
             walk_state = next_state
             current = walk_state.agent
             visited.add(current)
-            if start != current and rng.uniform() > 0.99:
+            if start != current and rng.uniform() > self._walk_end_threshold:
                 target = current
                 break
 
